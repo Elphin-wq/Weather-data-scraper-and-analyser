@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 # =====================
 
 api_key = "YOUR_API_KEY"
-city = "Chennai"
+city = "Coimbatore"
 
 # OpenWeatherMap API URL
 url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=metric"
